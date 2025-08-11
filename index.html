@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Professional Portfolio</title>
+  <style>
+    /* Reset and base styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f7fbfd;
+      color: #0a2525;
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+    }
+
+    .container {
+      background: Black;
+      border-radius: 15px;
+      width: 100%;
+      max-width: 960px;
+      box-shadow: 0 4px 20px rgb(0 0 0 / 0.1);
+      overflow: hidden;
+    }
+
+    header {
+      padding: 1rem 2rem;
+      background: 
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: 2px;
+      color: #0a2525;
+    }
+
+    nav a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: #2f8f91;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #0a2525;
+    }
+
+    .btn-talk {
+      background-color: #0a6b6d;
+      color: white;
+      padding: 0.5rem 1.25rem;
+      border-radius: 5px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background-color 0.3s;
+    }
+
+    .btn-talk:hover {
+      background-color: #084d4e;
+    }
+
+    .main {
+      display: flex;
+      padding: 3rem 2rem;
+      gap: 3rem;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .text-section {
+      flex: 1 1 320px;
+      max-width: 480px;
+    }
+
+    .text-section h1 {
+      font-size: 2.25rem;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+
+    .text-section h2 {
+      font-size: 1.5rem;
+      color: #2f8f91;
+      margin-bottom: 1rem;
+    }
+
+    .text-section p {
+      font-size: 1rem;
+      color: #4a6a6a;
+      margin-bottom: 2rem;
+    }
+
+    .btn-group button {
+      border: none;
+      border-radius: 5px;
+      padding: 0.5rem 1.25rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-right: 1rem;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .btn-learn {
+      background-color: transparent;
+      border: 2px solid #2f8f91;
+      color: #2f8f91;
+    }
+
+    .btn-learn:hover {
+      background-color: #2f8f91;
+      color: white;
+    }
+
+    .btn-contact {
+      background-color: #0a6b6d;
+      color: white;
+    }
+
+    .btn-contact:hover {
+      background-color: #084d4e;
+    }
+
+    .image-section {
+      flex: 1 1 320px;
+      max-width: 480px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .image-section img {
+      width: 100%;
+      max-width: 360px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 8px 15px rgba(10, 107, 109, 0.3);
+    }
+
+    @media (max-width: 700px) {
+      .main {
+        flex-direction: column;
+      }
+      .text-section, .image-section {
+        max-width: 100%;
+        flex: 1 1 100%;
+      }
+      .image-section {
+        margin-top: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">MDF</div>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Services</a>
+        <a href="#">Experience</a>
+        <a href="#">Skill</a>
+        <a href="#">Portfolio</a>
+      </nav>
+      <button class="btn-talk">LET'S TALK ABOUT MY LIFE</button>
+    </header>
+
+    <main class="main">
+      <section class="text-section">
+        <h1>Hello, I'm <span style="color:#2f8f91;">Leonard</span></h1>
+        <h2>Web Developer</h2>
+        <p>
+          I am a Criminology student of the University of the Cordilleras, I'm a working student and a Judo Player last semester at University of the Cordilleras. My hobbies are going to gym, watching movies, and cooking. In the year of 2019 after I graduate Senior High School also in the University of the Cordilleras, I stop studying because of the pandemic and Find work to earn money for my tuition for my college, I work as a construction worker at Atok Benguet, I work as a dishwasher and dining staff at the Gerry's at the New Town's Plaza, and after this work I work at the PEZA LOAKAN I'm a Production Operator that time and I resigned 2022 of December to continue my college </p>
+        <div class="btn-group">
+          <button class="btn-learn">LEARN MORE</button>
+          <button class="btn-contact">CONTACT US</button>
+        </div>
+      </section>
+
+      <section class="image-section">
+        <img src="/mnt/data/e9a4c989-75df-4f0f-aa40-4e38cc4d2a40.png" alt="Steve Milner" />
+      </section>
+    </main>
+  </div>
+</body>
+</html>
